@@ -1,5 +1,5 @@
 # Bracken Mod
-
+## This branch is a WIP for 26.3, currently, it is using the 26.2 datapack (neoforge tested only)
 A collection of files used for converting (the Bracken Pack)[https://github.com/BrackenStrike/BrackenPack] into a mod.
 
 This repository has two submodules, so it should be cloned with the appropriate flag :
